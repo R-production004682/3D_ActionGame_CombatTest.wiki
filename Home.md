@@ -47,6 +47,7 @@ Unity 6000.3.18f1 で `3D_ActionGame_PlayerTest` を開き、`Assets/SampleScene
 
 - [始め方と操作](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Getting-Started)
 - [戦闘とコンボ](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Combat)
-- [ヒット演出の見方](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Hit-Feel)
+- [ヒット演出と切り替え項目](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Hit-Feel)
+- [演出パラメータ一覧](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Effect-Parameters)
 - [開発と調整](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Development)
 - [困ったとき](https://github.com/R-production004682/3D_ActionGame_CombatTest/wiki/Troubleshooting)
